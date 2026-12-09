@@ -4,7 +4,7 @@
 
 Mirror and control your phone from your computer. See your Android screen in a window, use it with your mouse and keyboard, hear its sound, take screenshots and record. Mirror your iPhone or iPad on a Mac, too.
 
-No cloud, no account, no ads. Video and sound go straight from your phone to your computer.
+No cloud, no account, no ads. Video and sound go straight from your phone to your computer. If you connect an AI assistant through MCP, the screenshots and screen text it reads go to that assistant, and cloud assistants process them on their own servers.
 
 **[usemirrorly.com](https://usemirrorly.com)** · **[Docs](https://docs.usemirrorly.com)** · **[Report a bug](../../issues/new/choose)**
 
@@ -33,7 +33,7 @@ The desktop app updates itself.
 
 ## Free and Pro
 
-Mirroring, control, sound, screenshots and AI agents are free. Pro adds full resolution up to 120 fps, Wi-Fi, recording and a window that stays on top. See [pricing](https://usemirrorly.com/#pricing).
+Mirroring, control, sound, screenshots and AI agents are free. Pro adds full resolution up to 120 fps, Wi-Fi, recording and a window that stays on top. Pro goes on sale with 1.0; until then you can join early access. See [pricing](https://usemirrorly.com/#pricing).
 
 ## Getting started
 
@@ -51,3 +51,9 @@ This repository is where Mirrorly's bugs and ideas live. The app's source code i
 - [Report a bug](../../issues/new?template=bug_report.yml)
 - [Suggest a feature](../../issues/new?template=feature_request.yml)
 - See what changed in the [changelog](CHANGELOG.md)
+
+## Credits
+
+Mirrorly uses the open-source [scrcpy](https://github.com/Genymobile/scrcpy) server (Apache-2.0) on the phone. Thanks to the scrcpy project. The full notices for the open-source parts are in [third-party-licenses.txt](https://usemirrorly.com/third-party-licenses.txt).
+
+The comparison on [usemirrorly.com](https://usemirrorly.com/#compare) is based on each product's public information as of December 2026. Features and plans change, so check their sites. "Varies" means it depends on the version or plan.
