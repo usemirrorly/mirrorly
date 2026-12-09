@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Docs and troubleshooting
+    url: https://docs.usemirrorly.com/#troubleshooting
+    about: Most setup problems are answered here.
+  - name: Billing and Pro licenses
+    url: https://usemirrorly.com/pro
+    about: Manage your subscription or license key.
