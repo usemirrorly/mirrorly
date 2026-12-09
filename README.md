@@ -1,4 +1,6 @@
-# Mirrorly
+<p align="center"><img src=".github/logo.png" width="96" height="96" alt="Mirrorly logo"></p>
+
+<h1 align="center">Mirrorly</h1>
 
 Mirror and control your phone from your computer. See your Android screen in a window, use it with your mouse and keyboard, hear its sound, take screenshots and record. Mirror your iPhone or iPad on a Mac, too.
 
